@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mini CRM")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40df577ed7f4ad7ca484a7bbd406bf86ff4c7abd")]
 [assembly: System.Reflection.AssemblyProductAttribute("mini CRM")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mini CRM")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
